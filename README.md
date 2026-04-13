@@ -31,6 +31,7 @@ This project is a basic implementation of a **Ticket NFT system** built using So
 
 **Contract Address:**
 `CA74BLKADBGIBZYUTSRD27EOWUSKLKN2VTKLIVGMACHBWNW4LDAJDQP3`
+https://stellar.expert/explorer/testnet/contract/CA74BLKADBGIBZYUTSRD27EOWUSKLKN2VTKLIVGMACHBWNW4LDAJDQP3
 
 You can interact with this contract using Soroban CLI or integrate it into your frontend application.
 
